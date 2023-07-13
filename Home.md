@@ -6,7 +6,6 @@ This project was written for educational purposes. The goal of this project is c
 
 
 ## Guide to using the project:
-
     Entity
     Working with the database
     Data model
