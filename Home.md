@@ -1,4 +1,4 @@
-## Welcome to the OnlineStore1 wiki!
+## Welcome to the OnlineStore1 project wiki!
 
 ## About the project
 
