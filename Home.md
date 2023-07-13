@@ -7,8 +7,6 @@ This project was written for educational purposes. The goal of this project is c
 
 ## Guide to using the project:
 
-    Connecting telegram bot
     Entity
-    Processing messages from the user
     Working with the database
     Data model
