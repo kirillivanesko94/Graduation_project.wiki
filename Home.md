@@ -6,6 +6,6 @@ This project was written for educational purposes. The goal of this project is c
 
 
 ## Guide to using the project:
-    [Entity] (https://github.com/kirillivanesko94/OnlineStore1/wiki/Entity)
+    1. [Entity](https://github.com/kirillivanesko94/OnlineStore1/wiki/Entity)
     Working with the database
     Data model
