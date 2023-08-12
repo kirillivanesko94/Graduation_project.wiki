@@ -10,3 +10,4 @@ This project was written for educational purposes. The goal of this project is c
 1. [Entity](https://github.com/kirillivanesko94/OnlineStore1/wiki/Entity)
 2. [Working with the database](https://github.com/kirillivanesko94/OnlineStore1/wiki/Working-with-the-database)
 3. [Data model](https://github.com/kirillivanesko94/OnlineStore1/wiki/Data-model)
+4. [Front-end](https://github.com/kirillivanesko94/OnlineStore1/wiki/Front-end)
