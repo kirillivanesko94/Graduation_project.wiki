@@ -10,9 +10,8 @@ All entities are marked with the **@Entity** annotation to reflect them in tabul
 
 The @Data annotation allows you not to prescribe methods in classes: getters and setters, equals and hashCode, toString. This annotation is used thanks to the following framework:
 ```maven
-   <dependency>
-            <groupId>org.projectlombok</groupId>
-            <artifactId>lombok</artifactId>
-            <version>1.18.26</version>
-            <scope>provided</scope>
-        </dependency>
+    <dependency>
+      <groupId>org.projectlombok</groupId>
+      <artifactId>lombok</artifactId>
+      <optional>true</optional>
+    </dependency>
