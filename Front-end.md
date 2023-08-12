@@ -1,0 +1,2 @@
+A front end part of online store project is operated by docker engine. 
+Image is used for these purposes stored docker ghcr.io/bizinmitya/front-react-avito:v1.19 and can run with *run --rm -p 3000:3000* command.
